@@ -1,0 +1,161 @@
+@import url('https://googleapis.com');
+
+body {
+  background-color: #f4ece1;
+  color: #231710;
+  font-family: 'Outfit', 'Segoe UI', sans-serif;
+  overflow-x: hidden;
+}
+
+@keyframes cinemaFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Matching Cinematic Navbar */
+.top-navbar {
+  background: rgba(30, 19, 12, 0.94);
+  backdrop-filter: blur(12px);
+  color: #fcf9f4;
+  padding: 16px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  border-bottom: 2px solid #a67653;
+  box-shadow: 0 8px 30px rgba(30, 19, 12, 0.25);
+}
+
+.nav-brand {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 700;
+  font-size: 1.45rem;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #f4ece1;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #dfd2c3;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: 4px;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: rgba(166, 118, 83, 0.25);
+  color: #ffffff;
+}
+
+/* Cinematic Header */
+.page-header {
+  background: linear-gradient(135deg, #1e130c 0%, #3a2519 100%);
+  color: #f7f1e8;
+  border-bottom: 2px solid #a67653;
+  animation: cinemaFadeUp 0.6s ease-out both;
+}
+
+.header-eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #e6c5a8;
+  border: 1px solid rgba(230, 197, 168, 0.35);
+  padding: 4px 14px;
+  border-radius: 30px;
+  margin-bottom: 10px;
+}
+
+.page-header h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.3rem;
+}
+
+.page-header p {
+  color: #d8bea6;
+  font-weight: 300;
+}
+
+/* Custom Cards & Hover Effects */
+.custom-card {
+  border: 1px solid #d9c8b4;
+  border-top: 4px solid #3a2519;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(35, 23, 16, 0.1);
+  transition: background-color 0.3s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+  animation: cinemaFadeUp 0.75s ease-out both;
+}
+
+.custom-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 20px 40px rgba(35, 23, 16, 0.18);
+}
+
+.custom-card .card-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.4rem;
+}
+
+.card-photo {
+  height: 225px;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+
+.custom-card:hover .card-photo {
+  transform: scale(1.05);
+}
+
+/* Distinct Card Colour 1 + Lighter Hover */
+.card-espresso {
+  background-color: #e4d2bc;
+  color: #231710;
+}
+.card-espresso:hover {
+  background-color: #f6ede2;
+}
+
+/* Distinct Card Colour 2 + Lighter Hover */
+.card-caramel {
+  background-color: #ebd6bc;
+  color: #3a2519;
+}
+.card-caramel:hover {
+  background-color: #faf0e4;
+}
+
+/* Distinct Card Colour 3 + Lighter Hover */
+.card-sand {
+  background-color: #dccbb8;
+  color: #231710;
+}
+.card-sand:hover {
+  background-color: #f3eae0;
+}

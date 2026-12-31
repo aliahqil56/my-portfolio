@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Aliah Nur Aqilah</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">Aliah Nur Aqilah</div>
+    <ul class="nav-links">
+      <li><a href="portfolio.html">Home</a></li>
+      <li><a href="firstpage.html">About &amp; Hobby</a></li>
+      <li><a href="profile.html">Profile &amp; Skills</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <div class="structured-stack">
+
+      <!-- BOX 1: HEADER & DIRECT CHANNELS -->
+      <section class="structured-box">
+        <span class="eyebrow">01 • Correspondence &amp; Channels</span>
+        <h1>Contact Information</h1>
+        <p style="margin-bottom: 22px;">
+          For academic inquiries, web design collaborations, or professional correspondence, please connect through any of the verified channels listed below.
+        </p>
+
+        <div class="contact-ledger-grid">
+          <div class="ledger-card">
+            <span class="ledger-label">Electronic Mail</span>
+            <strong>aliahnaqibah06@gmail.com</strong>
+            <a href="mailto:aliahnaqibah06@gmail.com" class="ledger-action">Compose Email →</a>
+          </div>
+
+          <div class="ledger-card">
+            <span class="ledger-label">WhatsApp (Malaysia)</span>
+            <strong>+60 12-345 6789</strong>
+            <a href="https://wa.me" target="_blank" class="ledger-action">Open WhatsApp →</a>
+          </div>
+
+          <div class="ledger-card">
+            <span class="ledger-label">Discord Handle</span>
+            <strong>aliah_aqilah</strong>
+            <a href="#discordPopup" class="ledger-action">View Details →</a>
+          </div>
+
+          <div class="ledger-card">
+            <span class="ledger-label">Instagram</span>
+            <strong>@aliah.aqilah</strong>
+            <a href="https://instagram.com" target="_blank" class="ledger-action">Visit Profile →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- BOX 2: FORMAL INQUIRY FORM (CONNECTED TO YOUR FORMSPREE ENDPOINT) -->
+      <section class="structured-box">
+        <span class="eyebrow">02 • Direct Dispatch</span>
+        <h2>Send a Formal Inquiry</h2>
+
+        <form action="https://formspree.io/f/xnpvrbgq" method="POST" class="paper-form">
+          <div class="form-row-grid">
+            <div class="field-group">
+              <label for="senderName">Full Name</label>
+              <input type="text" id="senderName" name="full_name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="field-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="name@example.com" required>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="inquirySubject">Subject</label>
+            <input type="text" id="inquirySubject" name="subject" placeholder="e.g., Web Design Project / Academic Inquiry" required>
+          </div>
+
+          <div class="field-group">
+            <label for="inquiryMessage">Message</label>
+            <textarea id="inquiryMessage" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-bronze" style="border:none; cursor:pointer;">Dispatch Message</button>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- PURE CSS POPUP: DISCORD HANDLE -->
+  <div class="paper-modal-overlay" id="discordPopup">
+    <div class="paper-modal-box">
+      <span class="eyebrow">Discord Contact</span>
+      <h2>Discord Username</h2>
+      <p>You may reach me directly on Discord using the username below:</p>
+      <div class="handle-highlight">aliah_aqilah</div>
+      <a href="#" class="btn-bronze">Close Window</a>
+    </div>
+  </div>
+
+</body>
+</html>
