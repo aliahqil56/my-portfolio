@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Web Page — Aliah Nur Aqilah</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">Aliah Nur Aqilah</div>
+    <ul class="nav-links">
+      <li><a href="portfolio.html">Home</a></li>
+      <li><a href="firstpage.html" class="active">About &amp; Hobby</a></li>
+      <li><a href="profile.html">Profile &amp; Skills</a></li>
+	        <li><a href="contact.html">Contact</a></li>
+			      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <div class="structured-stack">
+      
+      <!-- BOX 1: HEADER & HOBBY -->
+      <section class="structured-box">
+        <span class="eyebrow">01 • Personal Interest</span>
+        <h1>My First Web Page</h1>
+        <p>
+          One of my favorite hobbies is practicing Seni Silat, a traditional martial art that strengthens focus, self-discipline, and perseverance. Applying these same principles to web development enables me to construct clean, well-structured, and user-friendly websites.
+        </p>
+      </section>
+
+      <!-- BOX 2: CORE WEB TECHNOLOGIES -->
+      <section class="structured-box">
+        <span class="eyebrow">02 • Technical Foundation</span>
+        <h2>Core Web Technologies</h2>
+        <ul class="styled-list tech-pill-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </section>
+
+      <!-- BOX 3: 5-CAT STACKED PHOTO DECK & GOOGLE LINK -->
+      <section class="structured-box">
+        <span class="eyebrow">03 • Visual Gallery &amp; Resource</span>
+        <h2>Feline Photography Gallery</h2>
+
+        <div class="photo-deck-wrapper">
+          <input type="radio" name="cat-deck" id="cat-1" class="deck-radio" checked>
+          <input type="radio" name="cat-deck" id="cat-2" class="deck-radio">
+          <input type="radio" name="cat-deck" id="cat-3" class="deck-radio">
+          <input type="radio" name="cat-deck" id="cat-4" class="deck-radio">
+          <input type="radio" name="cat-deck" id="cat-5" class="deck-radio">
+
+          <div class="deck-stage">
+            <!-- LEFT ARROWS -->
+            <label for="cat-5" class="deck-arrow prev-arrow prev-1" aria-label="Previous photo">&#8249;</label>
+            <label for="cat-1" class="deck-arrow prev-arrow prev-2" aria-label="Previous photo">&#8249;</label>
+            <label for="cat-2" class="deck-arrow prev-arrow prev-3" aria-label="Previous photo">&#8249;</label>
+            <label for="cat-3" class="deck-arrow prev-arrow prev-4" aria-label="Previous photo">&#8249;</label>
+            <label for="cat-4" class="deck-arrow prev-arrow prev-5" aria-label="Previous photo">&#8249;</label>
+
+            <!-- 5 STACKED CAT PHOTO CARDS -->
+            <div class="photo-deck">
+              <div class="deck-card card-1">
+                <img src="cat1.jpg" alt="First domestic cat resting peacefully on a soft cushion">
+                <span class="photo-caption">01 / 05 — Gallery Print</span>
+              </div>
+              <div class="deck-card card-2">
+                <img src="cat2.jpg" alt="Second cat sitting upright and wearing stylish glasses">
+                <span class="photo-caption">02 / 05 — Gallery Print</span>
+              </div>
+              <div class="deck-card card-3">
+                <img src="cat3.jpg" alt="Third playful cat lounging near warm sunlight">
+                <span class="photo-caption">03 / 05 — Gallery Print</span>
+              </div>
+              <div class="deck-card card-4">
+                <img src="cat4.jpg" alt="Fourth cat curled up comfortably indoors">
+                <span class="photo-caption">04 / 05 — Gallery Print</span>
+              </div>
+              <div class="deck-card card-5">
+                <img src="cat5.jpg" alt="Fifth cat portrait showing whiskers and expressive eyes">
+                <span class="photo-caption">05 / 05 — Gallery Print</span>
+              </div>
+            </div>
+
+            <!-- RIGHT ARROWS -->
+            <label for="cat-2" class="deck-arrow next-arrow next-1" aria-label="Next photo">&#8250;</label>
+            <label for="cat-3" class="deck-arrow next-arrow next-2" aria-label="Next photo">&#8250;</label>
+            <label for="cat-4" class="deck-arrow next-arrow next-3" aria-label="Next photo">&#8250;</label>
+            <label for="cat-5" class="deck-arrow next-arrow next-4" aria-label="Next photo">&#8250;</label>
+            <label for="cat-1" class="deck-arrow next-arrow next-5" aria-label="Next photo">&#8250;</label>
+          </div>
+        </div>
+
+        <div class="box-footer">
+          <a href="https://www.google.com/" target="_blank" class="btn-bronze">Visit Google</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+</body>
+</html>
